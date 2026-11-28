@@ -1,0 +1,2 @@
+﻿import { services } from '../data/landing'
+export function Servicos() { return <section id="servicos" className="sv"><div className="c"><div className="pill">EMAGRECIMENTO • COMPORTAMENTO ALIMENTAR • SAÚDE DA MULHER • SEM RESTRIÇÃO • ACOLHIMENTO</div><div className="g3">{services.map((service) => <div className="card" key={service.title}><span className="ic">{service.icon}</span><h3>{service.title}</h3><p>{service.description}</p><a href="#contato">Saiba mais &nbsp;→</a></div>)}</div></div></section> }
