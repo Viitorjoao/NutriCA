@@ -1,0 +1,2 @@
+﻿import { testimonials } from '../data/landing'
+export function Depoimentos() { return <section id="dep" className="dp"><div className="c"><div className="ey">DEPOIMENTOS</div><h2>Histórias que me enchem de orgulho</h2><div className="g3">{testimonials.map((item) => <div className="card" key={item.name}><div className="stars">★★★★★</div><p>"{item.quote}"</p><div className="au"><i/><div><b>{item.name}</b><small>{item.result}</small></div></div></div>)}</div></div></section> }
